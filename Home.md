@@ -1,1 +1,1 @@
-Welcome to the quota wiki!
+Welcome to the Quota wiki!
